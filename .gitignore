@@ -1,0 +1,12 @@
+imdb_model_output/
+imdb_roberta_gru_model/
+imdb_tokenized/
+sent140_model_output/
+sentiment140_cnn_gru_model/
+sentiment140_tokenized/
+venv/
+__pycache__/
+*.pyc
+.vscode/
+cleaned_sentiment140.csv
+sentiment140.csv
